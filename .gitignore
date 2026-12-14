@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Gacetas PDF del MSP (693 MB): se descargan con src/ingesta/gacetas_msp.py.
+# En el repositorio quedan el manifiesto y los CSV ya extraídos e integrados.
+data/raw/msp/**/*.pdf
+data/raw/msp/manifiesto_*.csv
+
+# Salidas que se regeneran al ejecutar el sistema
+data/historico.csv
+data/alertas*.csv
+data/alertas.tmp
+data/metrics.json
+data/modelo_stream.json
+
+# Archivos de trabajo y entregables que no son código
+*.tgz
+*.docx
+data/*_nuevo.*
+/capturas/
